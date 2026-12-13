@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <title>O Verdadeiro Elixir da Longevidade</title>
+  <link rel="stylesheet" href="pagina.css">
+  <script src="config.js" defer></script>
+  <script src="pagina.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#checkout">Ir ao checkout</a>
+  <main>
+    <section class="poster wrap">
+      <h1 class="sr">O Verdadeiro Elixir da Longevidade</h1>
+      <img src="assets/elixir-aprovado.webp" width="1122" height="1402" alt="O Verdadeiro Elixir da Longevidade. Um guia digital para entender os probióticos e fazer as melhores escolhas. Cálice com símbolo do infinito e guia digital Segredos revelados. Entenda, conheça, aprenda, evolua. Leitura simples. Conteúdo organizado. Imagem conceitual. Conteúdo educativo, sem promessa de prolongamento da vida.">
+      <a class="poster-action" href="#checkout" aria-label="Quero acessar o guia"></a>
+    </section>
+
+    <section class="wrap section" id="checkout">
+      <div>
+        <span class="eyebrow">Guia digital</span>
+        <h2>Acesse o guia</h2>
+        <p>Preço de referência: <span id="referencia">R$ 29,90</span></p>
+        <p class="price" id="valor">R$ 19,90</p>
+        <p id="nota">Oferta atual · pagamento único por PIX</p>
+        <p id="operacao" role="status">Entrega digital imediata após a confirmação do pagamento.</p>
+        <button class="text-button" type="button" id="alternativa">Ver condição alternativa</button>
+        <p id="vendedor"></p>
+      </div>
+
+      <div class="checkout-panel">
+        <h3>Acesso imediato ao PDF</h3>
+        <p>Guia digital completo (13 páginas) com leitura simples e conteúdo organizado para consulta prática.</p>
+        <a id="btnComprar" class="button" href="https://checkoutseguro.info/checkout/cmwfzy9r206n301ptte8vxwji?offer=1KF1XJ0" rel="noopener">Garantir acesso por R$ 19,90</a>
+        <p class="fine">Você será direcionado ao ambiente seguro de pagamento. Assim que o PIX for confirmado, o guia em PDF é liberado automaticamente.</p>
+      </div>
+    </section>
+
+    <section class="wrap section capture" id="secaoCapture" hidden>
+      <div>
+        <h2>Prefere receber novidades?</h2>
+        <p>Deixe seu e-mail para autorizar nosso contato.</p>
+      </div>
+      <form id="leadForm">
+        <label for="leadEmail">Seu e-mail</label>
+        <input id="leadEmail" type="email" autocomplete="email" required maxlength="254">
+        <label class="check">
+          <input id="leadConsent" type="checkbox" required>
+          Autorizo receber novidades e ofertas por e-mail.
+        </label>
+        <button class="button" id="leadButton" type="submit">Cadastrar meu e-mail</button>
+        <p id="leadStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Elixir da Longevidade</span>
+    <span>Conteúdo digital educativo</span>
+  </footer>
+
+  <dialog id="saida">
+    <button class="close" id="fechar" aria-label="Fechar oferta alternativa">×</button>
+    <span class="eyebrow">Condição alternativa</span>
+    <h2>O guia por <span id="valorModal">R$ 9,99</span></h2>
+    <p>Uma opção de menor preço para acessar o mesmo guia digital. Pagamento único por PIX.</p>
+    <button id="aceitar" class="button" type="button">Acessar por R$ 9,99</button>
+    <button id="recusar" class="text-button" type="button">Continuar sem esta condição</button>
+  </dialog>
+</body>
+</html>
